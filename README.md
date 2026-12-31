@@ -5,7 +5,7 @@
 </picture>
 
 <!-- LIVE_STATUS:START -->
-<sub>🪟 Jendela: <b>Semarang</b> (25.5°C · Rain Showers · 00:39 WIB) · 📺 TV CRT: <b>CODING LIVE</b> · 🐱 Kucing: <b>bangun & menemani coding</b> · 📚 Rak buku: <b>Top Languages</b></sub>
+<sub>🪟 Jendela: <b>Semarang</b> (25.5°C · Rain Showers · 00:40 WIB) · 📺 TV CRT: <b>CODING LIVE</b> · 🐱 Kucing: <b>bangun & menemani coding</b> · 📚 Rak buku: <b>Top Languages</b></sub>
 <!-- LIVE_STATUS:END -->
 
 <br />
