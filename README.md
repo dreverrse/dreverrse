@@ -4,10 +4,6 @@
   <img src="./assets/room.svg" alt="Real-time Semarang pixel developer room — live weather window, CRT commit TV, and animated cat" width="100%" />
 </picture>
 
-<!-- LIVE_STATUS:START -->
-<sub>🪟 Jendela: <b>Semarang</b> (25.5°C · Rain Showers · 00:40 WIB) · 📺 TV CRT: <b>CODING LIVE</b> · 🐱 Kucing: <b>bangun & menemani coding</b> · 📚 Rak buku: <b>Top Languages</b></sub>
-<!-- LIVE_STATUS:END -->
-
 <br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-dreverrse-0D1321?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/dreverrse)
