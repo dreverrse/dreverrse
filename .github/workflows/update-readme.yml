@@ -1,0 +1,53 @@
+name: Live Semarang Room & Profile Sync
+
+on:
+  schedule:
+    # Auto-sync every 20 minutes for live Semarang weather, day/night sky, WIB clock, and latest commits
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [refresh-profile]
+  push:
+    branches:
+      - main
+    paths:
+      - "config.json"
+      - "scripts/**"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-profile-sync
+  cancel-in-progress: true
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate real-time SVGs and update README
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/generate.py
+
+      - name: Commit and push updated live assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet assets/ README.md; then
+            echo "No changes to commit."
+          else
+            git add assets/ README.md
+            git commit -m "chore(live): sync Semarang weather & coding feed [skip ci]"
+            git push
+          fi

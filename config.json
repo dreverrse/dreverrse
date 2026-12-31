@@ -1,0 +1,21 @@
+{
+  "username": "dreverrse",
+  "sign_text": "HI THERE",
+  "display_name_override": "",
+  "bio_override": "",
+  "city": "Semarang",
+  "region": "Central Java, ID",
+  "latitude": -6.9667,
+  "longitude": 110.4167,
+  "timezone": "Asia/Jakarta",
+  "tz_label": "WIB",
+  "cat_style": "ginger",
+  "featured_repos": [],
+  "exclude_repos": [],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/dreverrse"
+    }
+  ]
+}
