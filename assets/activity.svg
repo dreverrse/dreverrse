@@ -29,7 +29,7 @@
   <g fill="#A78BFA"><rect x="796.7" y="76.0" width="8.1" height="2.7"/><rect x="794.0" y="78.7" width="2.7" height="2.7"/><rect x="804.8" y="78.7" width="2.7" height="2.7"/><rect x="794.0" y="81.4" width="2.7" height="2.7"/><rect x="804.8" y="81.4" width="2.7" height="2.7"/><rect x="796.7" y="84.1" width="8.1" height="2.7"/><rect x="794.0" y="86.8" width="2.7" height="2.7"/><rect x="804.8" y="86.8" width="2.7" height="2.7"/><rect x="794.0" y="89.5" width="2.7" height="2.7"/><rect x="804.8" y="89.5" width="2.7" height="2.7"/><rect x="796.7" y="92.2" width="8.1" height="2.7"/><rect x="810.2" y="76.0" width="10.8" height="2.7"/><rect x="810.2" y="78.7" width="2.7" height="2.7"/><rect x="821.0" y="78.7" width="2.7" height="2.7"/><rect x="810.2" y="81.4" width="2.7" height="2.7"/><rect x="821.0" y="81.4" width="2.7" height="2.7"/><rect x="810.2" y="84.1" width="2.7" height="2.7"/><rect x="821.0" y="84.1" width="2.7" height="2.7"/><rect x="810.2" y="86.8" width="2.7" height="2.7"/><rect x="821.0" y="86.8" width="2.7" height="2.7"/><rect x="810.2" y="89.5" width="2.7" height="2.7"/><rect x="821.0" y="89.5" width="2.7" height="2.7"/><rect x="810.2" y="92.2" width="10.8" height="2.7"/></g>
 
   <line x1="692" y1="116" x2="860" y2="116" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="700" cy="136" r="4" fill="#58A6FF"/>
-  <text x="712" y="139.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">ACTIVE TODAY</text>
-  <text x="696" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.8" fill="#64748B">SYNC: 01 Jan 2027 · 10:51 WIB</text>
+  <circle cx="700" cy="136" r="4" fill="#3FB950"/>
+  <text x="712" y="139.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">CODING LIVE</text>
+  <text x="696" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.8" fill="#64748B">SYNC: 01 Jan 2027 · 19:15 WIB</text>
 </svg>
